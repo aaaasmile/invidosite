@@ -1,0 +1,21 @@
+title: Nuova versione Invido
+datetime: 2026-12-22
+id: 26-12-22-NuovaversioneInvido-PS
+tags:
+---
+<header class="withimg">
+  <div>
+    <h1>Nuova versione Invido</h1>
+    <time>22 Dicembre 2026</time>
+  </div>
+  <img src="foto01.jpg" /> 
+</header>
+<section>
+  <p>Ho creato una nuova versione del gioco Invido, completamente riscritto per SDL 3.0.</p>
+  <p>Il programma segue la falsariga del Solitario ed ha un Help integrato</p>
+  <p>Ho corretto diversi problemi della vecchia versione, primo fra tutti la gestione del punteggio.</p>
+  <p>La versione Windows 2.3.12 la potete scaricare da questo link:
+    [linkcap 'Versione Windows', 'https://sourceforge.net/projects/invido/files/latest/download?source=directory']
+  </p>
+  
+</section>    

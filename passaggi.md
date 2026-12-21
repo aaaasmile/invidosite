@@ -31,7 +31,7 @@ Bisogna lanciare il server locale con:
 
      cd .\launcher\
      .\launcher.exe  
-     
+
 ## Formato mdhtml
 È un file che ha una sezione per i dati come i files md e una con il contenuto.
 Nella parte del contenuto uso il codice html. Per velocizzare la generazione dei tag, uso
@@ -222,7 +222,7 @@ Al momento il processo funziona con Visual Code (profilo Edit Post).
 Il database sarebbe meglio scaricarlo da current su invido.it.
 Per il nuovo post:
 
-    .\invido-site.exe  -newpost "Storia di Breda" -date "2016-03-05" -watch
+    .\invido-site.exe  -newpost "Nuova versione Invido" -date "2026-12-22" -watch
 
 Ora edito il nuovo file mdhtml e vedo subito il risultato (nell'esempio di sopra su http://localhost:5572/posts/2025/04/17/25-04-17-NuovoSito/).
 
