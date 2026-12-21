@@ -26,7 +26,12 @@ Poi mentre cambio il file 24-11-08-ProssimaGara.mdhtml, mi piazzo col browser su
     http://localhost:5572/posts/2024/11/24-11-08-ProssimaGara/
 per vedere il cambiamenti nell'output statico dopo un browser reload
 
+## Vedere il risultato
+Bisogna lanciare il server locale con:
 
+     cd .\launcher\
+     .\launcher.exe  
+     
 ## Formato mdhtml
 È un file che ha una sezione per i dati come i files md e una con il contenuto.
 Nella parte del contenuto uso il codice html. Per velocizzare la generazione dei tag, uso
