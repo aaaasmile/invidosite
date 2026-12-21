@@ -49,9 +49,11 @@ func (ln *mdhtLinkSimpleNode) Transform(templDir string) error {
 	CtxFirst := struct {
 		HrefLink    string
 		DisplayLink string
+		OpenNewPage bool
 	}{
 		HrefLink:    ln.href_arg,
 		DisplayLink: ln.href_arg,
+		OpenNewPage: true,
 	}
 	var partFirst bytes.Buffer
 	if err := tmplPage.ExecuteTemplate(&partFirst, "linkbase", CtxFirst); err != nil {

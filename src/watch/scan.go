@@ -192,30 +192,37 @@ func traversePost(doc *html.Node, postItem *idl.PostItem) {
 			has_title_img = false
 		}
 		if section_first && n.Type == html.ElementNode && n.DataAtom == atom.P {
-			if n.FirstChild != nil {
-				abstract := n.FirstChild.Data
-				abstract = strings.Trim(abstract, " ")
-				abstract = strings.Trim(abstract, "\n")
-				abstract = strings.Trim(abstract, " ")
-
-				maxlen := 40
-				cutPos := maxlen - 3
-				if len(abstract) > cutPos {
-					cutted := abstract[0:cutPos]
-					rest := abstract[cutPos:]
-					next_space_ix := strings.Index(rest, " ")
-					if next_space_ix > 0 {
-						cutted = fmt.Sprintf("%s%s", cutted, rest[0:next_space_ix])
-					}
-					abstract = fmt.Sprintf("%s...", cutted)
-				}
-				//fmt.Println("** abstract ", abstract)
-				if len(abstract) > 4 {
-					postItem.Abstract = abstract
-				}
-			}
+			searchForAbstract(n, postItem)
 			return
 		}
+	}
+}
+
+// searchForAbstract uses the first paragraph, starting from n and going through its
+// siblings, that begins with a usable text (e.g. not with a link or an image)
+func searchForAbstract(n *html.Node, postItem *idl.PostItem) {
+	for ; n != nil; n = n.NextSibling {
+		if n.Type != html.ElementNode || n.DataAtom != atom.P {
+			continue
+		}
+		if n.FirstChild == nil || n.FirstChild.Type != html.TextNode {
+			continue
+		}
+		// collapse newlines and multiple spaces
+		abstract := strings.Join(strings.Fields(n.FirstChild.Data), " ")
+		if len(abstract) <= 4 {
+			continue
+		}
+		maxlen := 120
+		cutPos := maxlen - 3
+		if len(abstract) > cutPos {
+			// cut only on a space, so that words and utf-8 chars are never broken
+			if next_space_ix := strings.Index(abstract[cutPos:], " "); next_space_ix >= 0 {
+				abstract = fmt.Sprintf("%s...", abstract[:cutPos+next_space_ix])
+			}
+		}
+		postItem.Abstract = abstract
+		return
 	}
 }
 

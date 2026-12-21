@@ -1,10 +1,5 @@
 {{- define "linkbase" -}}
-<a href="{{.HrefLink}}" 
-{{if .OpenNewPage -}}
-target="_blank"
-{{end -}}
->{{.DisplayLink}}</a>
-
+<a href="{{.HrefLink}}"{{if .OpenNewPage}} target="_blank"{{end}}>{{.DisplayLink}}</a>
 {{- end -}}
 
 {{- define "figstack" -}}
@@ -22,13 +17,17 @@ target="_blank"
 <iframe allowfullscreen="allowfullscreen" frameborder="0" height="266" mozallowfullscreen="mozallowfullscreen" src="https://www.youtube.com/embed/{{.VideoID}}?feature=player_embedded\" webkitallowfullscreen="webkitallowfullscreen" width="320"></iframe>
 {{- end -}}
 
+
 {{- define "latestposts" -}}
 <h3 class="centered subtitle">Ultime novità</h3>
 <ul>
-    {{- range .LatestPosts}}
+    {{- range $index, $post := .LatestPosts}}
     <li>
-        <a href="{{.Link}}">{{.Title}}</a>
-        <time datetime="{{.DateTimeTxt}}">{{.DateFormatted}}</time>
+        <a href="{{$post.Link}}">{{.Title}}</a>
+        <time datetime="{{$post.DateTimeTxt}}">{{.DateFormatted}}</time>
+        {{- if eq $index 0}}
+        <ul><li><i>{{$.Abstract}}</i><p><a href="{{$post.Link}}"> <i>Leggi tutto</i></a></p></li></ul>
+        {{- end}}
     </li>
     {{- end}}
 </ul>

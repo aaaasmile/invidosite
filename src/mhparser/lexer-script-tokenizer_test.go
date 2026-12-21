@@ -389,11 +389,11 @@ id: 20241108-00
 		return
 	}
 	secline = ll.ArrayValue[1]
-	if !strings.Contains(secline, `id="AustriaBackyardUltra2024011_00" onclick="appGallery.displayImage`) {
+	if !strings.Contains(secline, `id="AustriaBackyardUltra2024011_00" data-id="00" onclick="appGallery.displayImage`) {
 		t.Errorf("expected AustriaBackyardUltra2024011 in generated  html, but %s ", secline)
 		return
 	}
-	if !strings.Contains(secline, `id="backyard_award_02" onclick="appGallery.displayImage`) {
+	if !strings.Contains(secline, `id="backyard_award_02" data-id="00" onclick="appGallery.displayImage`) {
 		t.Errorf("expected backyard_award.png in generated  html, but %s ", secline)
 		return
 	}
@@ -649,8 +649,8 @@ s<p>[latest_posts 'Invido SIte', '7']</p>e`
 		return
 	}
 	secline := ll.ArrayValue[1]
-	if !strings.Contains(secline, "Ultimi post") {
-		t.Errorf("expected  Ultimi post, but %s ", secline)
+	if !strings.Contains(secline, "Ultime novità") {
+		t.Errorf("expected  Ultime novità, but %s ", secline)
 	}
 }
 
