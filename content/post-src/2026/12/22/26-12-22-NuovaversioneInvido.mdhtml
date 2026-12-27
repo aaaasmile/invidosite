@@ -11,12 +11,15 @@ tags:
   <img src="foto01.jpg" /> 
 </header>
 <section>
-  <p>Ho creato una nuova versione del gioco Invido, completamente riscritto per SDL 3.0.</p>
+  <p>Ho creato una nuova versione del gioco Invido per il Browser e Windows, completamente riscritto per SDL 3.0.</p>
   <p>Il programma segue la falsariga del Solitario ed ha un Help integrato</p>
   <p>Ho corretto diversi problemi della vecchia versione, primo fra tutti la gestione del punteggio.</p>
   <p>La versione Windows 2.3.12 la potete scaricare da questo link:
     [linkcap 'Versione Windows', 'https://sourceforge.net/projects/invido/files/latest/download?source=directory']
   </p>
   <p>Maggiori informazioni alla pagina [linknext 'Invido', '/pages/invido']</p>
+  <p class="center">
+    [img_link_run 'foto01_320.jpg', '/web/invido', 'Gioca nel Browser']
+  </p>
 
 </section>    
