@@ -1,12 +1,12 @@
 title: Nuova versione Invido
 datetime: 2026-12-22
 id: 26-12-22-NuovaversioneInvido-PS
-tags:
+tags: Invido
 ---
 <header class="withimg">
   <div>
-    <h1>Nuova versione Invido</h1>
-    <time>22 Dicembre 2026</time>
+    <h1>Nuova versione Invido e Solitario</h1>
+    <time>31 Dicembre 2026</time>
   </div>
   <img src="foto01.jpg" /> 
 </header>
@@ -24,5 +24,9 @@ tags:
   <p class="center">
     [img_link_run 'foto01_320.jpg', '/web/invido', 'Gioca nel Browser']
   </p>
-
+  <p>
+    Per quanto riguarda il Solitario ho aggiornato la versione Android. L'ultima release si trova su:
+    [linkcap 'Versione Android',
+    'https://github.com/aaaasmile/AndroSolitario/releases']
+  </p>
 </section>    
