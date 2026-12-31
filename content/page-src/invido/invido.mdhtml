@@ -13,8 +13,16 @@ description: Scopri le regole del gioco di carte Invido, le varianti più comuni
     italiano è puramente artificiale, vale a dire che ho immaginato come potete giocare usando l'italiano
     invece del dialetto.
   </p>
+  <h3>Versione Browser</h3>
+  <p class="center">
+    [img_link_run 'foto01_320.jpg', '/web/invido', 'Gioca nel Browser']
+  </p>
+  <h3>Versione Android</h3>
+  <p>L'ultima versione Android la potete scaricare da questo link:
+    [linkcap 'Versione Android', 'https://github.com/aaaasmile/AndroSolitario/releases']
+
   <h3>Versione Windows</h3>
-  <p>La versione Windows 2.3.12 la potete scaricare da questo link:
+  <p>L'ultima versione Windows la potete scaricare da questo link:
     [linkcap 'Versione Windows', 'https://sourceforge.net/projects/invido/files/latest/download?source=directory']
 
   <h3>Screenshots</h3>
