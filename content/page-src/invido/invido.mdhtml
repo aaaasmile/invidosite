@@ -17,6 +17,10 @@ description: Scopri le regole del gioco di carte Invido, le varianti più comuni
   <p class="center">
     [img_link_run 'foto01_320.jpg', '/web/invido', 'Gioca nel Browser']
   </p>
+  <figure>
+    [youtube 'dutzUkvN20k']
+    <figcaption>Una partita a Invido</figcaption>
+  </figure>
   <h3>Versione Android</h3>
   <p>L'ultima versione Android la potete scaricare da questo link:
     [linkcap 'Versione Android', 'https://github.com/aaaasmile/AndroSolitario/releases']
